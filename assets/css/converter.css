@@ -1,0 +1,68 @@
+/* Basic clean styles to resemble the screenshot */
+.wccc-card {
+  max-width: 640px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.wccc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.wccc-field input,
+.wccc-field select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+.wccc-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  margin-bottom: 12px;
+}
+.wccc-select {
+  flex: 1;
+}
+.wccc-swap {
+  align-self: flex-end;
+  border: 1px solid #d1d5db;
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.wccc-submit {
+  width: 100%;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 8px 0;
+}
+.wccc-result {
+  margin-top: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  background: #f9fafb;
+}
+.wccc-status {
+  font-size: 16px;
+}
+.wccc-result strong {
+  font-size: 20px;
+}
+label {
+  font-size: 13px;
+  color: #374151;
+}
